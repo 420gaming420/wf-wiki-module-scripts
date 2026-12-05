@@ -2075,6 +2075,12 @@
       "reason": "Failed to convert Module:Cosmetics/data/weaponskin/doc: Waiting for selector `.mw-scribunto-print` failed",
       "ignored_at": "2026-11-25T10:59:47.451Z",
       "attempt_count": 1
+    },
+    {
+      "module": "Module:Color/okhsl",
+      "reason": "Failed to convert Module:Color/okhsl: Lua error: Lua error in Module:JSON at line 147: Unjsonifiable type: function..Backtrace:[C]: in function \"error\"Module:JSON:147: in function \"stringify\"Module:JSON:134: in function \"stringify\"console input:9: ?",
+      "ignored_at": "2026-12-05T10:22:39.769Z",
+      "attempt_count": 1
     }
   ]
 }
