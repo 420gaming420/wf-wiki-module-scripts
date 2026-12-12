@@ -2099,6 +2099,12 @@
       "reason": "Failed to convert Module:WikiTheme/styles.css: Lua error: Lua error in package.lua at line 80: module 'Module:WikiTheme/styles.css' not found.Backtrace:[C]: in function \"error\"package.lua:80: in function \"load\"package.lua:99: in function \"require\"console inp",
       "ignored_at": "2026-12-06T10:02:47.142Z",
       "attempt_count": 1
+    },
+    {
+      "module": "Module:DamageTypes/infobox",
+      "reason": "Failed to convert Module:DamageTypes/infobox: Lua error: Lua error in Module:JSON at line 147: Unjsonifiable type: function..Backtrace:[C]: in function \"error\"Module:JSON:147: in function \"stringify\"Module:JSON:134: in function \"stringify\"console input:9: ?",
+      "ignored_at": "2026-12-12T16:41:16.820Z",
+      "attempt_count": 1
     }
   ]
 }
