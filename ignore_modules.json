@@ -2105,6 +2105,18 @@
       "reason": "Failed to convert Module:DamageTypes/infobox: Lua error: Lua error in Module:JSON at line 147: Unjsonifiable type: function..Backtrace:[C]: in function \"error\"Module:JSON:147: in function \"stringify\"Module:JSON:134: in function \"stringify\"console input:9: ?",
       "ignored_at": "2026-12-12T16:41:16.820Z",
       "attempt_count": 1
+    },
+    {
+      "module": "Module:Glyphs",
+      "reason": "Failed to convert Module:Glyphs: Lua error: Lua error in Module:JSON at line 147: Unjsonifiable type: function..Backtrace:[C]: in function \"error\"Module:JSON:147: in function \"stringify\"Module:JSON:134: in function \"stringify\"console input:9: ?",
+      "ignored_at": "2026-12-21T08:35:08.054Z",
+      "attempt_count": 1
+    },
+    {
+      "module": "Module:Glyphs/doc",
+      "reason": "Failed to convert Module:Glyphs/doc: Lua error: Lua error in package.lua at line 80: module 'Module:Glyphs/doc' not found.Backtrace:[C]: in function \"error\"package.lua:80: in function \"load\"package.lua:99: in function \"require\"console input:8: ?[C]",
+      "ignored_at": "2026-12-21T08:35:12.353Z",
+      "attempt_count": 1
     }
   ]
 }
